@@ -1,7 +1,7 @@
 Incoming connections will have
 
-1. IP Address of Source
-2. Host to Connect To
+1. IP Address of Source  (Will be checked to ensure this is within the range of allowed IPs. Thats to prevent people on Wifi using the proxy due to poorly implemented apps) 
+2. Host to Connect To  (This will be checked against whitelist and will be mapped to the AppID)
 
 Additional Headers that will be required are
 
